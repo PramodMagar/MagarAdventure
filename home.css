@@ -508,11 +508,13 @@ nav svg {
 }
 
 .Kayak-School-Info{
-    padding-left: 50px;
-    padding-right: 50px;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    font-size: medium;
+    padding: 20px;
     padding-bottom: 20px;
-    /* max-width: 1200px; */
-}
+    }
 
 .All-kayaking-containents {
     display: flex;
